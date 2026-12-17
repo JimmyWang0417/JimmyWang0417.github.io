@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <path id="snake" d="M24 1.5c-11 0-10.5 4.4-10.5 4.4v5.6h11v1.6H9S1.5 12 1.5 24s6.6 11 6.6 11h3.8v-5.9c0-4 3.4-7.1 7.3-7.1h10.4c3.2 0 5.8-2.6 5.8-5.8v-9c0-3.3-3.9-5.7-11.4-5.7Z"/>
+  </defs>
+  <use href="#snake" fill="#3876a5"/><circle cx="19" cy="7" r="2" fill="white"/>
+  <g transform="rotate(180 24 24)"><use href="#snake" fill="#ffce40"/><circle cx="19" cy="7" r="2" fill="white"/></g>
+</svg>

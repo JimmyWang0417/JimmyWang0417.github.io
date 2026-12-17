@@ -1,11 +1,11 @@
 # JimmyWang0417.github.io
 
-王君睿（Junrui Wang）的个人主页：中英双语静态单页（默认英文，页首 `EN | 中文` 切换）。
+王君睿（Junrui Wang）的中英双语个人主页。桌面端使用固定侧栏，移动端使用顶部折叠菜单。
 
 - 线上地址：<https://jimmywang0417.github.io/>
 - 源码分支：`master`
 - 部署方式：GitHub Actions + GitHub Pages Artifact（对齐团队主页 [clyzcst.github.io](https://github.com/clyzcst/clyzcst.github.io) 的思路）
-- 不露脸：无头像 / 照片
+- 头像使用小狗照片，横幅为西安日落像素画。
 
 ## 部署架构
 
@@ -36,7 +36,7 @@ npm run preview
 # → http://127.0.0.1:8080/
 ```
 
-语言：`?lang=en` / `?lang=zh`，或页首切换（写入 `localStorage`）。
+默认显示英文和浅色主题。可在侧栏或移动端页首切换语言和主题，偏好保存在 `localStorage` 中。访问 `?lang=en` 或 `?lang=zh` 可直接指定语言。
 
 ## 内容板块
 
