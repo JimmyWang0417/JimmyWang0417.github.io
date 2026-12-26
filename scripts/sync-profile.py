@@ -21,7 +21,7 @@ strings = translations.read_text()
 keys = {
     "C++": "skCpp", "Python": "skPy", "JavaScript": "skJs", "Git": "skGit",
     "Kotlin": "skKotlin", "ArkTS": "skArkTS", "HarmonyOS": "skHarmonyOS", "Linux": "skLinux",
-    "TypeScript": "skTs", "PyQt5": "skQt", "NixOS": "skNix", "GitHub Actions": "skActions",
+    "TypeScript": "skTs", "PyQt": "skQt", "NixOS": "skNix", "GitHub Actions": "skActions",
     "Codex": "skCodex", "Claude Code": "skClaude", "Antigravity": "skAntigravity",
     "Paseo": "skPaseo", "Competitive Programming": "skCp", "AI Infra": "skAi",
     "Markdown": "skMarkdown", "Minecraft": "skMc",
