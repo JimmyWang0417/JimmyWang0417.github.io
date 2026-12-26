@@ -38,6 +38,10 @@ npm run preview
 
 语言：`?lang=en` / `?lang=zh`，或页首切换（写入 `localStorage`）。
 
+## 同步 GitHub 个人卡片
+
+在本站仓库运行 `python3 scripts/sync-profile.py ../JimmyWang0417`。脚本读取本地 GitHub 主页仓库的浅色横幅和 README 图标表，同步顺序、图标和英文说明，保留本站的英文姓名和中文翻译。新增卡片时需在脚本的 `keys` 和 `js/i18n.js` 中补上相应条目。检查并提交同步结果后，Pages 按现有流程部署。
+
 ## 内容板块
 
 About → Education → Experience → Projects / Open Source → Awards → Links。

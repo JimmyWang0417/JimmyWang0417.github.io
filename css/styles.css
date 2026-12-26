@@ -405,7 +405,7 @@ code {
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.6rem;
   margin: 0 0 1.35rem;
   padding: 0;
@@ -431,14 +431,9 @@ code {
   box-shadow: 0 8px 20px rgba(14, 116, 144, 0.08);
 }
 
-.skill-emoji {
-  font-size: 1.4rem;
-  line-height: 1;
-}
-
 .skill-icon {
-  width: 1.7rem;
-  height: 1.7rem;
+  width: 2rem;
+  height: 2rem;
   object-fit: contain;
 }
 
@@ -447,7 +442,7 @@ code {
   color: var(--primary);
 }
 
-.skills-grid span:not(.skill-emoji) {
+.skills-grid span {
   color: var(--neutral-500);
   font-size: 0.7rem;
   line-height: 1.3;
